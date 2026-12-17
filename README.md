@@ -3,7 +3,10 @@
 </p>
 <h1 align="center">imgshfl</h1>
 <p align="center"><strong>Rename. Randomize. Convert.</strong></p>
-<p align="center">0.9.0 Beta · macOS 14+ · Apple silicon</p>
+<p align="center">
+  <a href="https://github.com/m0rhua/imgshfl/releases/download/v0.9.0-beta/imgshfl-0.9.0-beta-arm64.zip"><img src="Docs/Download.svg" width="240" height="48" alt="Download imgshfl 0.9.0 Beta for macOS on Apple silicon (ZIP)"></a>
+</p>
+<p align="center"><a href="https://github.com/m0rhua/imgshfl/releases/tag/v0.9.0-beta">0.9.0 Beta</a> · macOS 14+ · Apple silicon</p>
 
 [English](#english) · [Deutsch](#deutsch) · [Français](#français) · [Español](#español)
 
